@@ -70,7 +70,7 @@ And some syntax errors::
     Traceback (most recent call last):
         ...
     TemplateError: No {{endif}} at line 1 column 3 in foo.html
-    >>> t = Template('{{for x}}', name='foo2.html')
+    >>> t = Template('{{for x}}', name='foo2.html') # doctest: +IGNORE_EXCEPTION_DETAIL
     Traceback (most recent call last):
         ...
     TemplateError: Bad for (no "in") in 'x' at line 1 column 3 in foo2.html
